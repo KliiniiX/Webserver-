@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="de">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Webshop E3FS1</title></head>
+<body style="font-family:sans-serif;max-width:40rem;margin:2rem auto;padding:0 1rem">
+<h1>Webshop E3FS1</h1>
+<p>NGINX &rarr; Gunicorn &rarr; Flask &rarr; MariaDB</p>
+<table border="1" cellpadding="8" style="border-collapse:collapse;width:100%">
+<tr><th>Produkt</th><th>Preis</th></tr>
+{% for name, preis in produkte %}<tr><td>{{ name }}</td><td>{{ "%.2f"|format(preis) }} &euro;</td></tr>{% endfor %}
+</table>
+</body>
+</html>
